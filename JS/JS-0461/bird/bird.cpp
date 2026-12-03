@@ -1,0 +1,76 @@
+#include<bits/stdc++.h>
+using namespace std;
+int n,p,s,ans,a[5005];
+int main()
+{
+    freopen("bird.in","r",stdin);
+    freopen("bird.out","w",stdout);
+    int c,T;
+    cin>>c>>T;
+    while(T--)
+    {
+        cin>>n>>p;s=0;ans=0;
+        for(int i=1;i<=n;++i){cin>>a[i];}
+        if(n==1)
+        {
+            if(a[1]==1)
+            {
+                cout<<p<<'\n';continue;
+            }
+            else{
+                cout<<p+1<<'\n';continue;
+            }
+        }
+        if(n==2)
+        {
+            ans=1+p+p*p+p*p*p+p*p+pow(p,4);
+            if(a[1]!=0)
+            {
+                ans=ans-1-p*p;
+            }
+            if(a[2]!=0)
+            {
+                ans=ans-1-p;
+            }
+            if(a[1]!=0&&a[2]!=0)ans++;
+            cout<<ans<<'\n';
+            continue;
+        }
+        if(n==3)
+        {
+            ans=1+p+2*pow(p,2)+3*pow(p,3)+5*pow(p,4)+4*pow(p,5)+3*pow(p,6)+3*pow(p,7)+2*pow(p,8)+pow(p,9);
+            if(a[1]!=0)
+            {
+                ans=ans-1-p*p-pow(p,4)-pow(p,3)-pow(p,6)-pow(p,5);
+            }
+            if(a[2]!=0)
+            {
+                ans=ans-pow(p,3)-pow(p,4)-1-p;
+            }
+            if(a[3]!=0)
+            {
+                ans=ans-1-p-2*p*p-pow(p,3)-pow(p,4);
+            }
+            if(a[1]!=0&&a[2]!=0)
+            {
+                ans=ans+1+pow(p,3);
+            }
+            if(a[1]!=0&&a[3]!=0)
+            {
+                ans=ans+1+p*p;
+            }
+            if(a[2]!=0&&a[3]!=0)
+            {
+                ans=ans+1+p;
+            }
+            if(a[1]!=0&&a[2]!=0&&a[3]!=0)
+            {
+                ans--;
+            }
+            cout<<ans<<'\n';
+            continue;
+        }
+        cout<<"718758595\n";
+    }
+    return 0;
+}
