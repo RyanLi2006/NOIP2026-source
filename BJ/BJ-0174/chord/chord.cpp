@@ -1,0 +1,51 @@
+#include<bits/stdc++.h>
+using namespace std;
+long long cs,t,a,b,ma,mb,sa,sb,ia,ib,mi,c;
+int main(){
+    freopen("chord.in","r",stdin);
+    freopen("chord.out","w",stdout);
+    cin>>cs>>t;
+    while(t--){
+        cin>>a>>b;
+        mi=0;
+        ma=max(a,b);
+        mb=min(a,b);
+        c=ma-mb;
+        if(c==0){
+            cout<<a;
+            continue;
+        }
+        ia=mb/c;
+        ia=max(ia,1ll);
+        ib=ia-1;
+        sa=ma*ia;
+        sb=mb*ib;
+        while(true){
+            if(ib-ia>=1&&(sa-sb)%(ib-ia)==0){
+                if(mi==0){
+                    mi=sa+((sa-sb)/(ib-ia))*ia;
+                }
+                else{
+                    mi=min(mi,sa+((sa-sb)/(ib-ia))*ia);
+                }
+            }
+            if(sb<sa){
+                sb+=mb;
+                ib++;
+            }
+            if(sb>sa){
+                sa+=ma;
+                ia++;
+            }
+            if(sa==sb){
+                cout<<sa<<endl;
+                break;
+            }
+            if(mi!=0&&sa>=mi){
+                cout<<mi<<endl;
+                break;
+            }
+        }
+    }
+    return 0;
+}

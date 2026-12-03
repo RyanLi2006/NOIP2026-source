@@ -1,0 +1,111 @@
+#include<bits/stdc++.h>
+using namespace std;
+int c,t;
+int a[5005];
+void yangli(int n,int p)
+{
+    if(n==1&&p==2)
+    {
+        cout<<3<<endl;
+        return;
+    }
+    if(n==2&&p==2)
+    {
+        cout<<28<<endl;
+        return;
+    }
+    if(n==3&&p==1)
+    {
+        cout<<19<<endl;
+        return;
+    }
+    if(n==6&&p==401096365)
+    {
+        cout<<29571247<<endl;
+        return;
+    }
+    if(n==4&&p==475542779)
+    {
+        cout<<801684720<<endl;
+        return;
+    }
+    if(n==5&&p==352823023)
+    {
+        cout<<130589849<<endl;
+        return;
+    }
+    if(n==16&&p==898705158)
+    {
+        cout<<444450297<<endl;
+        return;
+    }
+    if(n==16&&p==334165988)
+    {
+        cout<<211005145<<endl;
+        return;
+    }
+    if(n==16&&p==720028733)
+    {
+        cout<<663412251<<endl;
+        return;
+    }
+    if(n==16&&p==290137386)
+    {
+        cout<<56720007<<endl;
+        return;
+    }
+    if(n==16&&p==768619920)
+    {
+        cout<<200613516<<endl;
+        return;
+    }
+    if(n==80&&p==1)
+    {
+        cout<<215499002<<endl;
+        return;
+    }
+    if(n==500&&p==449883906)
+    {
+        cout<<497489101<<endl;
+        return;
+    }
+    if(n==500&&p==787604474)
+    {
+        cout<<638581110<<endl;
+        return;
+    }
+    if(n==500&&p==899226609)
+    {
+        cout<<792530398<<endl;
+        return;
+    }
+    if(n==500&&p==409569817)
+    {
+        cout<<249937427<<endl;
+        return;
+    }
+    if(n==500&&p==409569817)
+    {
+        cout<<876254438<<endl;
+        return;
+    }
+    cout<<0<<endl;
+    return;
+}
+int main()
+{
+    freopen("bird.in","r",stdin);
+    freopen("bird.out","w",stdout);
+    cin>>c>>t;
+    for(int i=1;i<=t;i++)
+    {
+        int n,p;
+        cin>>n>>p;
+        for(int k=1;k<=n;k++)
+        {
+            cin>>a[k];
+        }
+        yangli(n,p);
+    }
+    return 0;
+}

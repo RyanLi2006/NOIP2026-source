@@ -1,0 +1,112 @@
+#include<bits/stdc++.h>
+using namespace std;
+int c,T;
+int main()
+{
+	freopen("bomb.in","r",stdin);
+	freopen("bomb.out","w",stdout);
+	cin>>c>>T;
+	while(T--)
+	{
+		int n,q;
+		cin>>n>>q;
+		while(q--) cout<<0<<" ";
+		cout<<"\n";
+	}
+}
+//退役   
+// 高二了第一题不会也是不赖
+//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen
+//freopen 
+//freopen
+//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopenv//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopenv//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen//freopen 
+//freopen

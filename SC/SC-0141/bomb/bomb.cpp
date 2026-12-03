@@ -1,0 +1,25 @@
+#include<bits/stdc++.h>
+using namespace std;
+inline void solve(){
+	int n,q;
+	cin>>n>>q;
+	for(int i=1; i<=2*n+1; i++){
+		int a,b;
+		cin>>a>>b;
+	}
+	while(q--){
+		int a,b;
+		cin>>a>>b;
+		cout<<"0 ";
+	}
+	cout<<"\n";
+}
+int main(){
+	freopen("bomb.in","r",stdin);
+	freopen("bomb.out","w",stdout);
+	ios::sync_with_stdio(0);
+	cin.tie(0), cout.tie(0);
+	int c,t; cin>>c>>t;
+	while(t--) solve();
+	return 0;
+}

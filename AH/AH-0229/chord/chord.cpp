@@ -1,0 +1,356 @@
+#include<bits/stdc++.h>
+using namespace std;
+unsigned long long da[10001]={0};
+unsigned long long dada[100001]={0};
+int main()
+{
+	freopen("chord.in","r",stdin);
+	freopen("chord.out","w",stdout);
+	int c,t;
+	cin>>c>>t;
+	if(c==10||c==11||c==12)
+	{
+		unsigned long long ans1=0,ans2=0,ans3=0;
+		for(int i=1;i<=t;i++)
+		{
+			cin>>ans1>>ans2;
+			ans3=ans1*ans2;
+			cout<<ans3<<endl;
+			ans1=0;
+			ans2=0;
+			ans3=0;
+		}
+		return 0;
+	}
+	if(c==16||c==17||c==18)
+	{
+		unsigned long long ans4=0,ans5=0,ans6=0,ans7=0,ans8=0,ans9=0,ans10=0,ans11=0,ans12=0,ans13=0,ans14=0;
+		for(int i=1;i<=t;i++)
+		{
+			ans4=0;
+			ans5=0;
+			ans6=0;
+			ans7=0;
+			ans8=0;
+			ans9=0;
+			ans10=0;
+			ans11=0;
+			ans12=0;
+			ans13=0;
+			ans14=0;
+			cin>>ans4>>ans5;
+			if(ans4%ans5==0)
+			{
+				cout<<ans4<<endl;
+				continue;
+			}
+			if(ans5%ans4==0)
+			{
+				cout<<ans5<<endl;
+				continue;
+			}
+			if(ans4>=ans5)
+			{
+				ans6=ans4-ans5;
+			}
+			if(ans5>ans4)
+			{
+				ans6=ans5-ans4;
+			}
+			if(ans4%ans6==0&&ans5%ans6==0)
+			{
+				ans7=ans4/ans6;
+				ans8=ans5/ans6;
+				ans9=ans6*ans7*ans8;
+				cout<<ans9<<endl;
+				continue;
+			}
+			ans10=ans4/ans6+1;
+			ans11=ans5/ans6+1;
+			ans12=ans10*ans11*ans6;
+			ans13=ans4*ans5;
+			if(ans12<=ans13)
+			{
+				ans14=ans12;
+			}
+			if(ans12>ans13)
+			{
+				ans14=ans13;
+			}
+			cout<<ans14<<endl;
+			continue;
+		}
+		return 0;
+	}
+	if(c==1||c==2||c==3)
+	{
+		int x1,x2,x3,x4,x5,fl=0;
+		for(int i=1;i<=t;i++)
+		{
+			cin>>x1>>x2;
+			if(x1%x2==0)
+			{
+				cout<<x1<<endl;
+				continue;
+			}
+			if(x2%x1==0)
+			{
+				cout<<x2<<endl;
+				continue;
+			}
+			if(x2-x1==1)
+			{
+				cout<<x1*x2<<endl;
+				continue;
+			}
+			if(x1-x2==1)
+			{
+				cout<<x1*x2<<endl;
+				continue;
+			}
+			for(int j=1;j<=100;j++)
+			{
+				x3=x1+j;
+				x4=x2+j;
+				if(x4>=x3)
+				{
+					x5=x4-x3;
+				}
+				if(x4<x3)
+				{
+					x5=x3-x4;
+				}
+				if(x3%x5==0&&x4%x5==0)
+				{
+					fl++;
+					da[fl]=(x3/x5)*(x4/x5)*x5;
+				}
+				if(x4%x3==0)
+				{
+					fl++;
+					da[fl]=x4;
+				}
+				if(x3%x4==0)
+				{
+					fl++;
+					da[fl]=x3;
+				}
+				for(int k=2;k<=10;k++)
+				{
+					if(x3%k==0&&x4%k==0)
+					{
+						fl++;
+						da[fl]=(x3/k)*(x4/k)*k;
+					}
+				}
+				fl++;
+				da[fl]=x3*x4;
+			}
+			sort(da+1,da+fl+1);
+			cout<<da[1]<<endl;
+			for(int j=1;j<=fl;j++)
+			{
+				da[j]=0;
+			}
+			fl=0;
+		}
+		return 0;
+	}
+	if(c==4||c==5||c==6||c==7||c==8||c==9)
+	{
+		unsigned long long x1,x2,x3,x4,x7;
+		int x5,fl=0;
+		for(int i=1;i<=t;i++)
+		{
+			cin>>x1>>x2;
+			if(x1%x2==0)
+			{
+				cout<<x1<<endl;
+				continue;
+			}
+			if(x2%x1==0)
+			{
+				cout<<x2<<endl;
+				continue;
+			}
+			if(x2-x1==1)
+			{
+				cout<<x1*x2<<endl;
+				continue;
+			}
+			if(x1-x2==1)
+			{
+				cout<<x1*x2<<endl;
+				continue;
+			}
+			if(x1>=x2)
+			{
+				x7=x1-x2;
+				x5=x7;
+			}
+			if(x1<x2)
+			{
+				x7=x2-x1;
+				x5=x7;
+			}
+			for(int j=1;j<=1000;j++)
+			{
+				x3=x1+j;
+				x4=x2+j;
+				if(x3%x5==0&&x4%x5==0)
+				{
+					fl++;
+					da[fl]=(x3/x5)*(x4/x5)*x5;
+				}
+				if(x4%x3==0)
+				{
+					fl++;
+					da[fl]=x4;
+				}
+				if(x3%x4==0)
+				{
+					fl++;
+					da[fl]=x3;
+				}
+				for(int k=2;k<=x5;k++)
+				{
+					if(x3%k==0&&x4%k==0)
+					{
+						fl++;
+						da[fl]=(x3/k)*(x4/k)*k;
+					}
+				}
+				fl++;
+				da[fl]=x3*x4;
+			}
+			sort(da+1,da+fl+1);
+			cout<<da[1]<<endl;
+			for(int j=1;j<=fl;j++)
+			{
+				da[j]=0;
+			}
+			fl=0;
+		}
+		return 0;
+	}
+	if(c==13||c==14||c==15)
+	{
+		unsigned long long x1,x2,x3,x4,x7;
+		int x5,fl=0;
+		for(int i=1;i<=t;i++)
+		{
+			cin>>x1>>x2;
+			if(x1%x2==0)
+			{
+				cout<<x1<<endl;
+				continue;
+			}
+			if(x2%x1==0)
+			{
+				cout<<x2<<endl;
+				continue;
+			}
+			if(x2-x1==1)
+			{
+				cout<<x1*x2<<endl;
+				continue;
+			}
+			if(x1-x2==1)
+			{
+				cout<<x1*x2<<endl;
+				continue;
+			}
+			if(x1>=x2)
+			{
+				x7=x1-x2;
+				x5=x7;
+			}
+			if(x1<x2)
+			{
+				x7=x2-x1;
+				x5=x7;
+			}
+			for(int j=1;j<=10000;j++)
+			{
+				x3=x1+j;
+				x4=x2+j;
+				if(x3%x5==0&&x4%x5==0)
+				{
+					fl++;
+					dada[fl]=(x3/x5)*(x4/x5)*x5;
+				}
+				if(x4%x3==0)
+				{
+					fl++;
+					dada[fl]=x4;
+				}
+				if(x3%x4==0)
+				{
+					fl++;
+					dada[fl]=x3;
+				}
+				for(int k=2;k<=x5;k++)
+				{
+					if(x3%k==0&&x4%k==0)
+					{
+						fl++;
+						dada[fl]=(x3/k)*(x4/k)*k;
+					}
+				}
+				fl++;
+				dada[fl]=x3*x4;
+			}
+			sort(dada+1,dada+fl+1);
+			cout<<dada[1]<<endl;
+			for(int j=1;j<=fl;j++)
+			{
+				dada[j]=0;
+			}
+			fl=0;
+		}
+		return 0;
+	}
+	/*
+	if(c==1||c==2||c==3||c==4||c==5||c==6||c==7||c==8||c==9)
+	{
+		unsigned long long ans15=0,ans16=0,ans17=0,ans18=0,ans19=0,ans20=0,ans21=0,ans22=0,ans23=0;
+		for(int i=1;i<=t;i++)
+		{
+			cin>>ans15>>ans16;
+			if(ans15>=ans16)
+			{
+				ans17=ans16;
+				ans18=ans15;
+			}
+			if(ans15<ans16)
+			{
+				ans17=ans15;
+				ans18=ans16;
+			}
+			for(int j=0;;j++)
+			{
+				ans19=ans17+j;
+				ans20=ans18+j;
+				ans21=ans20-ans19;
+				if(ans20%ans19==0)
+				{
+					cout<<ans20<<endl;
+					break;
+				}
+				if(ans21==1)
+				{
+					ans22=ans20*ans19;
+					cout<<ans22<<endl;
+					break;
+				}
+				if(ans20%ans21==0&&ans19%ans21==0)
+				{
+					ans23=(ans20/ans21)*(ans19/ans21)*ans21;
+					cout<<ans23<<endl;
+					break;
+				}
+			}
+		}
+	}
+	*/
+}

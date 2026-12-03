@@ -1,0 +1,62 @@
+#include<bits/stdc++.h>
+using namespace std;
+#define int long long 
+int A;
+int B;
+int C;
+int D;
+int E;
+int F;
+int G;
+int H;
+int I;
+int J;
+int K;
+int L;
+int M;
+int N;
+int O;
+int P;
+int Q;
+int R;
+int S;
+int T;
+int U;
+int V;
+int W;
+int X;
+int Y;
+int Z;
+int a;
+int b;
+int c;
+int d;
+int e;
+int f;
+int g;
+int h;
+int i;
+int j;
+int k;
+int l;
+int m;
+int n;
+int o;
+int p;
+int q;
+int r;
+int s;
+int t;
+int u;
+int v;
+int w;
+int x;
+int y;
+int z;
+signed main(){
+	freopen("bomb.in","r",stdin);
+	freopen("bomb.out","w",stdout);
+	//请使用ANSI=936(GBK)控制台！ 
+	cout<<char(-65)<<char(-76)<<char(-75)<<char(-67)<<char(-63)<<char(-53)<<char(-46)<<char(-69)<<char(-58)<<char(-84)<<char(10)<<char(-95)<<char(-95)<<char(-95)<<char(-95)<<char(-69)<<char(-46)<<char(-80)<<char(-75)<<char(-42)<<char(-82)<<char(-68)<<char(-85)<<char(-75)<<char(-60)<<char(10)<<char(-95)<<char(-95)<<char(-95)<<char(-95)<<char(-95)<<char(-95)<<char(-74)<<char(-52)<<char(-44)<<char(-35)<<char(-75)<<char(-60)<<char(-61)<<char(-50)<<char(10)<<char(-95)<<char(-95)<<char(10)<<char(-63)<<char(-77)<<char(-79)<<char(-33)<<char(-78)<<char(-69)<<char(-42)<<char(-86)<<char(10)<<char(-95)<<char(-95)<<char(-95)<<char(-95)<<char(-50)<<char(-86)<<char(-70)<<char(-50)<<char(-76)<<char(-75)<<char(-73)<<char(-9)<<char(-41)<<char(-59)<<char(10)<<char(-95)<<char(-95)<<char(-95)<<char(-95)<<char(-95)<<char(-95)<<char(-95)<<char(-95)<<char(-50)<<char(-62)<<char(-59)<<char(-81)<<char(-75)<<char(-60)<<char(-73)<<char(-25)<<char(10)<<char(-95)<<char(-95)<<char(10)<<char(-44)<<char(-25)<<char(-77)<<char(-65)<<char(-75)<<char(-60)<<char(-77)<<char(-81)<<char(-49)<<char(-68)<<char(10)<<char(-95)<<char(-95)<<char(-95)<<char(-95)<<char(-49)<<char(-90)<<char(-47)<<char(-12)<<char(-75)<<char(-60)<<char(-51)<<char(-19)<<char(-49)<<char(-68)<<char(10)<<char(-95)<<char(-95)<<char(-95)<<char(-95)<<char(-95)<<char(-95)<<char(-95)<<char(-95)<<char(-74)<<char(-68)<<char(-76)<<char(-32)<<char(-56)<<char(-11)<<char(-75)<<char(-60)<<char(-49)<<char(-5)<<char(-54)<<char(-89)<<char(-63)<<char(-53)<<char(10)<<char(-95)<<char(-95)<<char(10)<<char(-42)<<char(-69)<<char(-63)<<char(-12)<<char(-49)<<char(-62)<<char(-46)<<char(-69)<<char(-58)<<char(-84)<<char(10)<<char(-95)<<char(-95)<<char(-95)<<char(-95)<<char(-45)<<char(-64)<<char(-44)<<char(-74)<<char(-75)<<char(-60)<<char(-43)<<char(-65)<<char(-64)<<char(-74)<<char(10);
+	return 0;
+} 

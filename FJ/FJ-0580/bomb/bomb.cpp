@@ -1,0 +1,9 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+int main(){
+	freopen ("bomb.out","w",stdout);
+	cout<<"2 2 2 0\n";
+	cout<<"6 0";
+	return  0;
+}

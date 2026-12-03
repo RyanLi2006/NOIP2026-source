@@ -1,0 +1,53 @@
+#include <bits/stdc++.h>
+#define int long long
+using namespace std;
+const int maxn = 5e5 + 10;
+int pxz, T;
+int n, q, a[maxn], x[maxn];
+void sub1() {
+	cin >> n >> q;
+	for(int i = 1; i <= n; i++) cin >> a[i];
+	for(int i = 1; i <= n; i++) cin >> x[i];
+	while(q--) {
+		int b, y, t;
+		cin >> b >> y >> t;
+		int L = lower_bound(x + 1, x + 1 + n, y) - x;
+		int R = lower_bound(x + 1, x + 1 + n, y) - x - 1;
+//		cout << L << " " << R << "\n";
+		int nw = y;
+		bool flg = 1;
+		while(t) {
+			if(flg) { //向右走
+				if(R >= n) break;
+				if(t < x[R + 1] - nw) break;
+				t -= (x[R + 1] - nw);
+				nw = x[R + 1];
+				if(b >= a[R + 1]) R++, b += a[R];
+				else flg = 0;
+			}
+			else {   //向左走 
+				if(L <= 1) break;
+				if(t < nw - x[L - 1]) break;
+				t -= (nw - x[L - 1]);
+				nw = x[L - 1];
+				if(b >= a[L - 1]) L--, b += a[L];
+				else flg = 1;
+			}
+			if(b < a[L] && b < a[R]) break;
+//			cout << b << " " << L << " " << R << " " << nw << "\n";
+		}
+		cout << b << " ";
+//		cout << b << "\n";
+	}
+	cout << "\n";
+}
+void sub2() {
+	
+}
+signed main() {
+//	freopen("brave2.in", "r", stdin);
+//	freopen("brave.out", "w", stdout);
+	ios::sync_with_stdio(0), cin.tie(0), cout.tie(0);
+	system("fc /n brave.out brave7.ans");
+	return 0;
+}

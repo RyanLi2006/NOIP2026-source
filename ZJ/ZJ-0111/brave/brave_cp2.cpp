@@ -1,0 +1,136 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+namespace MyNamespace {
+typedef long long ll;
+
+inline namespace MyIO {
+	inline ll rd() {
+		char ch = getchar();
+		ll s = 0, w = 1;
+		while (!isdigit(ch)) {
+			if (ch == '-') w = -1;
+			ch = getchar();
+		}
+		while (isdigit(ch)) {
+			s = (s << 3) + (s << 1) + (ch ^ 48);
+			ch = getchar();
+		}
+		return (s * w);
+	}
+	template<typename T>
+	inline void wr(T x) {
+		if (x < 0) x = -x, putchar('-');
+		if (x > 9) wr(x / 10);
+		putchar(x % 10 + 48);
+		return;
+	}
+	inline void wrsp() {}
+	template<typename T, typename... Args>
+	inline void wrsp(T x, Args... args) { wr(x), putchar(' '), wrsp(args...); }
+	inline void wrln() { putchar('\n'); }
+	template<typename T>
+	inline void wrln(T x) { wr(x), wrln(); }
+	template<typename T, typename... Args>
+	inline void wrln(T x, Args... args) { wrsp(x), wrln(args...); }
+}
+
+inline namespace Base {
+	#define bug(x) << #x << '=' << (x) << ' '
+	#define siz(A) int((A).size())
+	template<typename T>
+	constexpr inline T& Max(T &x, const T &y) { return x = max(x, y); }
+	template<typename T>
+	constexpr inline T& Min(T &x, const T &y) { return x = min(x, y); }
+}
+
+constexpr int inf = 2e9;
+
+constexpr int fn = 1.2e6;
+constexpr int N = fn + 10;
+
+int n, qn; ll a[N], b[N];
+struct qry_t {
+	ll a, t; int id;
+	int x, dir; // 1, -1
+	ll lst0, lst1;
+} Q[N]; int Q_l;
+ll ans[N]; uchar solved[N];
+
+ll s[N];
+void preproc() {
+	s[0] = 0;
+	for (int i = 1; i <= n; ++i) s[i] = s[i - 1] + a[i];
+	return;
+}
+
+
+void solve() {
+	for (int i = 1; i <= Q_l; ++i) {
+		auto &o = Q[i];
+		while (o.x >= 1 && o.x <= n) {
+			if (o.a >= a[o.x]) o.a += a[o.x], o.x += o.dir;
+			else {
+				o.x -= o.dir, o.dir *= -1;
+				break;
+			}
+		}
+		if (o.a == o.lst0) {
+			solved[]
+		}
+	}
+	return;
+}
+void solve_tc() {
+	n = rd(), qn = rd();
+	for (int i = 1; i <= n; ++i) a[i] = rd();
+	for (int i = 1; i <= n; ++i) b[i] = rd();
+	b[0] = -inf, b[n + 1] = inf;
+	for (int i = 1; i <= qn; ++i) {
+		auto &o = Q[i];
+		ll x;
+		o.a = rd(), x = rd(), o.t = rd();
+		o.x = lower_bound(b + 1, b + n + 1, x) - b;
+		if (o.x > n) o.t = -1;
+		else o.t -= (b[o.x] - x);
+		o.dir = +1;
+		o.lst0 = o.lst1 = -1;
+		ans[i] = 0, solved[i] = 0;
+	}
+
+	preproc();
+
+	Q_l = qn;
+	int tot = 0;
+	while (1) {
+		// if ([&]() -> bool {
+		// 	for (int i = 1; i <= qn; ++i) if (!solved[Q[i].id]) return 0;
+		// 	return 1;
+		// }()) break;
+		Q_l = remove_if(Q + 1, Q + Q_l + 1, [&](const qry_t &A) -> bool { return solved[A.id]; }) - (Q + 1);
+		if (Q_l <= 0) break;
+		for (int i = 1; i <= Q_l; ++i) {
+			auto &o = Q[i];
+			if (o.t < 0 || o.x <= 0 || o.x > n) solved[o.id] = 1;
+		}
+		Q_l = remove_if(Q + 1, Q + Q_l + 1, [&](const qry_t &A) -> bool { return solved[A.id]; }) - (Q + 1);
+		if (Q_l <= 0) break;
+
+		++tot;
+		solve();
+	}
+
+	cerr bug(tot) << endl;
+	for (int i = 1; i <= qn; ++i) wrln(ans[i]);
+	return;
+}
+void NamespaceMain() {
+	tp = rd(); int T = rd();
+	while (T--) solve_tc();
+	return;
+}
+}
+int main() {
+	MyNamespace::NamespaceMain();
+	return 0;
+}
